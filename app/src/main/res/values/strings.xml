@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Notes Storage</string>
+
+    <!-- MainActivity -->
+    <string name="main_toolbar_title">Notes</string>
+    <string name="action_sync">Sync</string>
+    <string name="action_add_note">New note</string>
+    <string name="filter_all">All</string>
+    <string name="filter_sqlite">SQLite</string>
+    <string name="filter_json">JSON</string>
+    <string name="empty_notes_title">No notes yet</string>
+    <string name="empty_notes_subtitle">Tap + to create a note in SQLite or JSON storage.</string>
+    <string name="empty_filter_subtitle">No notes found in the selected storage source.</string>
+
+    <!-- Badges & Storage labels -->
+    <string name="badge_sqlite">SQLite</string>
+    <string name="badge_json">JSON</string>
+    <string name="badge_both">Both</string>
+    <string name="note_updated_format">Updated %1$s</string>
+
+    <!-- NoteEditorActivity -->
+    <string name="editor_title_create">New Note</string>
+    <string name="editor_title_edit">Edit Note</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_save">Save Note</string>
+    <string name="action_navigate_up">Navigate up</string>
+    <string name="hint_note_title">Title</string>
+    <string name="hint_note_content">Content</string>
+    <string name="label_storage_destination">Save to storage</string>
+    <string name="storage_option_sqlite">SQLite (Primary)</string>
+    <string name="storage_option_json">JSON File (Secondary)</string>
+    <string name="current_storage_format">Currently stored in: %1$s</string>
+
+    <!-- Validation -->
+    <string name="error_title_required">Title cannot be empty</string>
+    <string name="error_content_required">Content cannot be empty</string>
+    <string name="error_empty_note">Please enter both a title and content before saving.</string>
+
+    <!-- Feedback & Dialogs -->
+    <string name="msg_note_saved_sqlite">Note saved to SQLite.</string>
+    <string name="msg_note_saved_json">Note saved to JSON file.</string>
+    <string name="msg_note_deleted">Note deleted.</string>
+    <string name="msg_note_not_found">Note could not be found.</string>
+    <string name="msg_sync_already_synced">Both storages are already in sync (%1$d notes).</string>
+    <string name="msg_sync_summary_detail">Sync complete: %1$d total (%2$d added &amp; %3$d updated in SQLite; %4$d added &amp; %5$d updated in JSON).</string>
+
+    <string name="dialog_delete_title">Delete note?</string>
+    <string name="dialog_delete_message">This will remove the note from all storage sources where it is saved.</string>
+    <string name="dialog_delete_confirm">Delete</string>
+    <string name="dialog_cancel">Cancel</string>
+</resources>

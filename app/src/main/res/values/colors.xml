@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="badge_sqlite_bg">#FFD6E4FF</color>
+    <color name="badge_sqlite_text">#FF104099</color>
+    <color name="badge_json_bg">#FFFFE8CC</color>
+    <color name="badge_json_text">#FF8A4B00</color>
+    <color name="badge_both_bg">#FFD5F5E3</color>
+    <color name="badge_both_text">#FF145A32</color>
+</resources>
